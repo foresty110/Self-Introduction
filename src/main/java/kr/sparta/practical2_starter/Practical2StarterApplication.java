@@ -9,6 +9,7 @@ public class Practical2StarterApplication {
     public static void main(String[] args) {
 
         SpringApplication.run(Practical2StarterApplication.class, args);
+
     }
 
 }
