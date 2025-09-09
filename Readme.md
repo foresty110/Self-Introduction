@@ -39,11 +39,15 @@
                └── 📄 result.html 👈 (결과 출력 페이지)
 ```
 ## 실행 방법 
-
-
+- IDE에서 `SpringBootApplication` 클래스를 실행합니다.
+- 실행 후 브라우저를 열고 다음 주소로 접속합니다.   
+  http://localhost:8080/form
+  
 ## 실행 화면
 <img width="1462" height="538" alt="image" src="https://github.com/user-attachments/assets/f0c08bf7-610b-4e36-94bb-11b6d460cbfc" />
 
-## 트러블 슈팅
-
-## 회고 
+## 트러블 슈팅 
+**Spring Boot에서 HTML 페이지 띄우기**    
+스프링 부트에서 HTML 페이지를 브라우저에 띄우려고 했지만, `http://localhost:8080` 접속 시 페이지가 표시되지 않아 문제를 겪었습니다.     
+원인은 스프링 부트가 기본적으로 루트 경로(`/`)에서 `index.html`만 찾고 `@GetMapping("/")`이 설정되지 않았기 때문입니다.    
+해결을 위해 원하는 HTML 파일을 작성하고 해당 경로에 대한 `@GetMapping` 메서드를 추가하여 브라우저에서 정상적으로 페이지를 확인할 수 있게 했습니다.   
